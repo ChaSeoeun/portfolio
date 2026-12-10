@@ -54,9 +54,10 @@
 .case-cover { margin-top: 40px; }
 .case-cover>img { display: block; width: 100%; height: auto; border-radius: 8px; background: #edf6f7; }
 .case-cover>figcaption { margin-top: 14px; font-size: 14px; color: var(--case-muted); }
-.case-meta { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; margin-top: 36px; padding: 32px 0; border-top: 1px solid #dfe5df; border-bottom: 1px solid #dfe5df; }
+.case-meta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 36px; padding: 32px 0; border-top: 1px solid #dfe5df; border-bottom: 1px solid #dfe5df; }
 .case-meta dt { margin-bottom: 12px; font-size: 14px; color: var(--case-muted); }
 .case-meta dd { font-size: 16px; font-weight: 500; line-height: 1.85; color: #283b2d; word-break: keep-all; }
+.case-meta dd:empty { min-height: 1.85em; }
 .case-section { margin-top: 96px; scroll-margin-top: 40px; }
 .case-section-heading .case-eyebrow { display: none; }
 .case-section-heading h3 { font-size: 36px; font-weight: 700; line-height: 1.35; letter-spacing: -1.4px; word-break: keep-all; }
