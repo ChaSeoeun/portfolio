@@ -411,14 +411,14 @@
         dialog.classList.add('active');
         document.body.style.overflow = 'hidden';
         document.querySelector('#portfolio-cont').inert = true;
-        closeProfile.focus();
+        closeProfile.focus({ preventScroll: true });
     });
     closeProfile.addEventListener('click', closeDialog);
     dialog.querySelector('.black-bg').addEventListener('click', closeDialog);
     dialog.addEventListener('keydown', event => {
         if (event.key === 'Escape') closeDialog();
         if (event.key !== 'Tab') return;
-        const focusable = [...dialog.querySelectorAll('button, a[href]')];
+        const focusable = [...dialog.querySelectorAll('button, a[href], [tabindex]')];
         const first = focusable[0];
         const last = focusable[focusable.length - 1];
         if (event.shiftKey && document.activeElement === first) {

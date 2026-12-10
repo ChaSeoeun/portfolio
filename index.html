@@ -76,50 +76,36 @@
             </div>
 
             <div class="my-sec-id-pop" role="dialog" aria-modal="true" aria-labelledby="profile-name" hidden>
-                <div class="black-bg"></div>
+                <div class="black-bg" aria-hidden="true"></div>
                 <div class="id-pop-cont">
-                    <button class="profile-close" type="button" aria-label="프로필 닫기">×</button>
-                    <div class="self-intro">
-                        <p id="profile-name">차 서은</p>
-                        <p>1994.04.28</p>
-                        <a href="tel:010.3337.6343">010.3337.6343</a>
-                        <p>chaseoeunn@gmail.com</p>
-                    </div>
-                    <div class="career">
-                        <h3>career</h3>
-                        <div class="career-cont">
-                            <div class="flex-area">
-                                <p class="year">2023.10 ~</p>
-                                <div class="career-text">
-                                    <p>리틀팍스</p>
-                                    <p class="s-text"><span>개발2팀 대리</span> 웹 퍼블리싱</p>
-                                </div>
+                    <header class="profile-titlebar">
+                        <p><svg viewBox="0 0 28 24" fill="none" aria-hidden="true"><path d="M2 7V4a2 2 0 0 1 2-2h7l3 3h10a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7Z"/><path d="M2 8h24"/></svg>About me</p>
+                        <button class="profile-close" type="button" aria-label="프로필 닫기"><span aria-hidden="true">×</span></button>
+                    </header>
+                    <div class="profile-body" tabindex="0" aria-label="프로필과 경력 내용">
+                        <div class="profile-intro">
+                            <div class="profile-identity">
+                                <p>Web Publisher</p>
+                                <h2 id="profile-name">차서은<span aria-hidden="true">.</span></h2>
                             </div>
-                            <div class="flex-area">
-                                <p class="year">2022.07 ~ 2023.09</p>
-                                <div class="career-text">
-                                    <p>나나성형외과</p>
-                                    <p class="s-text"><span>웹디자인팀</span> 웹 퍼블리싱</p>
-                                </div>
-                            </div>
-                            <div class="flex-area">
-                                <p class="year">2021.10 ~ 2022.04</p>
-                                <div class="career-text">
-                                    <p>렌탈프랜드, 올네고</p>
-                                    <p class="s-text"><span>연구개발팀 사원</span> 웹 퍼블리싱 / 웹개발 및 앱개발 컨택</p>
-                                </div>
-                            </div>
+                            <dl class="profile-contact">
+                                <div><dt>생년월일</dt><dd><time datetime="1994-04-28">1994.04.28</time></dd></div>
+                                <div><dt>연락처</dt><dd><a href="tel:01033376343">010.3337.6343</a></dd></div>
+                                <div><dt>이메일</dt><dd><a href="mailto:chaseoeunn@gmail.com">chaseoeunn@gmail.com</a></dd></div>
+                            </dl>
                         </div>
-                    </div>
-                    <div class="flex-area">
-                        <div class="portfolio-btn">
-                            <a target="_blank" rel="noopener noreferrer" href="https://github.com/ChaSeoeun">go to git</a>
-                        </div>
-                        <div class="portfolio-btn">
-                            <a target="_blank" rel="noopener noreferrer"
-                                href="https://ivory-pick-db4.notion.site/Cha-Seoeun-61aa2091133849bfaa7a821dde698df1?source=copy_link"
-                                class="notion-btn">go to notion</a>
-                        </div>
+                        <section class="profile-career" aria-labelledby="profile-career-title">
+                            <h3 id="profile-career-title">경력</h3>
+                            <ol class="profile-career-list">
+                                <li><p class="profile-period">2023.10 ~</p><div><h4>리틀팍스</h4><p class="profile-team">개발1팀 · 과장</p><p class="profile-role">웹 퍼블리싱</p></div></li>
+                                <li><p class="profile-period">2022.07 ~ 2023.09</p><div><h4>나나성형외과</h4><p class="profile-team">웹디자인팀</p><p class="profile-role">웹 퍼블리싱</p></div></li>
+                                <li><p class="profile-period">2021.10 ~ 2022.04</p><div><h4>렌탈프랜드, 올네고</h4><p class="profile-team">연구개발팀 · 사원</p><p class="profile-role">웹 퍼블리싱 / 웹개발 및 앱개발 컨택</p></div></li>
+                            </ol>
+                        </section>
+                        <footer class="profile-links">
+                            <a href="https://github.com/ChaSeoeun" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                            <a href="https://ivory-pick-db4.notion.site/Cha-Seoeun-61aa2091133849bfaa7a821dde698df1?source=copy_link" target="_blank" rel="noopener noreferrer">Notion <span aria-hidden="true">↗</span></a>
+                        </footer>
                     </div>
                 </div>
             </div>
