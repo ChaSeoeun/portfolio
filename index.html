@@ -4,51 +4,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>차서은 · Web Publisher</title>
+    <meta name="description" content="웹 퍼블리셔 차서은의 작업 공간과 포트폴리오입니다.">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/XEIcon-2.2.0/xeicon.min.css">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/workspace.css">
+    <link rel="stylesheet" href="css/project-window.css">
 </head>
 
-<body onselectstart="return false" ondragstart="return false" oncontextmenu="return false">
+<body>
     <main id="portfolio-cont">
-        <section id="intro" class="intro-sec">
-            <div class="intro-sec-text t1">믿고 맡길 수 있는</div>
-            <div class="intro-sec-text t2">꾸준히 성장하는</div>
-            <div class="intro-sec-text t3">트렌디에 맞게 변화할 줄 아는</div>
-            <div class="intro-sec-text t5">WEB PUBLISHER</div>
-            <div class="intro-sec-text t6">차서은입니다</div>
-        </section>
-
-        <section id="my" class="my-sec">
-            <div class="my-sec-id-pic">
-                <img src="img/id_picture.png" alt="">
-                <!-- <div class="my-sec-id-text">
-                    <p>1994.04.28</p>
-                    <p>CHA SEO EUN</p>
-                    <a href="tel:010.3337.6343">010.3337.6343</a>
-                </div> -->
-                <div class="my-sec-id-skill">
-                    <img class="skill1" src="img/skill_html.svg" alt="">
-                    <img class="skill2" src="img/skill_css.svg" alt="">
-                    <img class="skill3" src="img/skill_js.svg" alt="">
-                    <img class="skill4" src="img/skill_gsap.png" alt="">
-                    <img class="skill5" src="img/skill_figma.svg" alt="">
-                    <img class="skill6" src="img/skill_jquery.svg" alt="">
-                    <img class="skill7" src="img/skill_git.png" alt="">
+        <section id="my" class="my-sec" aria-labelledby="landing-title">
+            <div class="workspace-sticky">
+                <header class="workspace-header">
+                    <a class="wordmark" href="#my">SEO EUN<span>®</span></a>
+                    <nav class="workspace-actions" aria-label="빠른 메뉴">
+                        <a class="projects-shortcut" href="#desktop" data-desktop-shortcut>프로젝트 보기 <span aria-hidden="true">↗</span></a>
+                        <button class="my-sec-id-button" type="button" aria-haspopup="dialog">ABOUT ME <span aria-hidden="true">↗</span></button>
+                    </nav>
+                </header>
+                <div class="workspace-copy">
+                    <p class="hero-identity">차서은 <span aria-hidden="true">·</span> <span>Web Publisher</span></p>
+                    <h1 id="landing-title">생각을 담아,<br><span>화면으로 만들어요.</span></h1>
                 </div>
-                <div class="my-sec-id-button portfolio-btn">
-                    <a href="">SHOW MORE</a>
+                <ul class="skill-transfer" aria-label="사용하는 기술">
+                    <li class="skill-flight-item"><span class="skill-tile"><img src="img/skill_html.svg" alt="HTML5"></span></li>
+                    <li class="skill-flight-item"><span class="skill-tile"><img src="img/skill_css.svg" alt="CSS3"></span></li>
+                    <li class="skill-flight-item"><span class="skill-tile"><img src="img/skill_js.svg" alt="JavaScript"></span></li>
+                    <li class="skill-flight-item"><span class="skill-tile"><img src="img/skill_gsap.png" alt="GSAP"></span></li>
+                    <li class="skill-flight-item"><span class="skill-tile"><img src="img/skill_figma.svg" alt="Figma"></span></li>
+                    <li class="skill-flight-item"><span class="skill-tile"><img src="img/skill_jquery.svg" alt="jQuery"></span></li>
+                    <li class="skill-flight-item"><span class="skill-tile"><img src="img/skill_git.svg" alt="Git"></span></li>
+                </ul>
+                <div class="scene-perspective">
+                    <div class="desk-scene my-sec-id-pic">
+                        <img class="scene-fallback" src="img/camera/frame-001.png" width="1312" height="1199" alt="책상에서 코딩하는 차서은 캐릭터" fetchpriority="high" draggable="false">
+                    </div>
                 </div>
+                <div class="monitor-screen" id="desktop" inert aria-hidden="true">
+                    <div class="desktop-menubar"><span><strong>seoeun OS</strong><span class="menu-subtitle"> / portfolio</span></span><span class="desktop-status"><i></i> Available for good ideas</span></div>
+                    <div class="desktop-tools">
+                        <p class="dock-caption">MY TOOLKIT</p>
+                        <ul class="desktop-dock" aria-label="사용하는 기술">
+                            <li><button class="skill-tool" type="button" aria-label="HTML5" aria-expanded="false"><img src="img/skill_html.svg" alt=""><span class="skill-label" aria-hidden="true">HTML5</span></button></li>
+                            <li><button class="skill-tool" type="button" aria-label="CSS3" aria-expanded="false"><img src="img/skill_css.svg" alt=""><span class="skill-label" aria-hidden="true">CSS3</span></button></li>
+                            <li><button class="skill-tool" type="button" aria-label="JavaScript" aria-expanded="false"><img src="img/skill_js.svg" alt=""><span class="skill-label" aria-hidden="true">JavaScript</span></button></li>
+                            <li><button class="skill-tool" type="button" aria-label="GSAP" aria-expanded="false"><img src="img/skill_gsap.png" alt=""><span class="skill-label" aria-hidden="true">GSAP</span></button></li>
+                            <li><button class="skill-tool" type="button" aria-label="Figma" aria-expanded="false"><img src="img/skill_figma.svg" alt=""><span class="skill-label" aria-hidden="true">Figma</span></button></li>
+                            <li><button class="skill-tool" type="button" aria-label="jQuery" aria-expanded="false"><img src="img/skill_jquery.svg" alt=""><span class="skill-label" aria-hidden="true">jQuery</span></button></li>
+                            <li><button class="skill-tool" type="button" aria-label="Git" aria-expanded="false"><img src="img/skill_git.svg" alt=""><span class="skill-label" aria-hidden="true">Git</span></button></li>
+                        </ul>
+                    </div>
+                    <div class="desktop-content">
+                        <p class="eyebrow">WELCOME TO MY DESKTOP</p>
+                        <h2>작업 폴더를<br>열어보세요<span>.</span></h2>
+                        <p class="desktop-description">생각하고, 만들고, 더 나아진 결과를 담았어요.</p>
+                        <nav class="desktop-folders" aria-label="포트폴리오 폴더">
+                            <button class="desktop-folder" type="button" data-project="project-01" aria-haspopup="dialog" aria-controls="project-01"><span class="folder-icon" aria-hidden="true"><span>01</span></span><strong>Project 01</strong><span>리틀팍스 소개 페이지 ↗</span></button>
+                            <a class="desktop-folder" href="#portfolio-cont2"><span class="folder-icon" aria-hidden="true"><span>02</span></span><strong>Project 02</strong><span>프로젝트 폴더 열기 ↗</span></a>
+                            <a class="desktop-folder" href="#portfolio-cont3"><span class="folder-icon" aria-hidden="true"><span>03</span></span><strong>Project 03</strong><span>프로젝트 폴더 열기 ↗</span></a>
+                            <a class="desktop-folder" href="#portfolio-cont4"><span class="folder-icon" aria-hidden="true"><span>04</span></span><strong>Project 04</strong><span>프로젝트 폴더 열기 ↗</span></a>
+                        </nav>
+                    </div>
+                    <footer class="desktop-footer"><span>CHA SEO EUN · WEB PUBLISHER</span><a href="mailto:chaseoeunn@gmail.com">LET’S TALK ↗</a></footer>
+                </div>
+                <div class="workspace-bottom"><span class="scene-caption">아이디어와 커피, 그리고 약간의 집요함.</span><a class="scroll-cue" href="#portfolio">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a><span class="scene-step">01 — THE IDEA</span></div>
+                <div class="scene-progress" aria-hidden="true"><span></span></div>
             </div>
 
-            <div class="my-sec-id-pop">
+            <div class="my-sec-id-pop" role="dialog" aria-modal="true" aria-labelledby="profile-name" hidden>
                 <div class="black-bg"></div>
                 <div class="id-pop-cont">
-                    <i class="xi-close-circle"></i>
+                    <button class="profile-close" type="button" aria-label="프로필 닫기">×</button>
                     <div class="self-intro">
-                        <p>차 서은</p>
+                        <p id="profile-name">차 서은</p>
                         <p>1994.04.28</p>
                         <a href="tel:010.3337.6343">010.3337.6343</a>
                         <p>chaseoeunn@gmail.com</p>
@@ -81,10 +113,10 @@
                     </div>
                     <div class="flex-area">
                         <div class="portfolio-btn">
-                            <a target="_blank" href="https://github.com/ChaSeoeun">go to git</a>
+                            <a target="_blank" rel="noopener noreferrer" href="https://github.com/ChaSeoeun">go to git</a>
                         </div>
                         <div class="portfolio-btn">
-                            <a target="_blank"
+                            <a target="_blank" rel="noopener noreferrer"
                                 href="https://ivory-pick-db4.notion.site/Cha-Seoeun-61aa2091133849bfaa7a821dde698df1?source=copy_link"
                                 class="notion-btn">go to notion</a>
                         </div>
@@ -92,121 +124,104 @@
                 </div>
             </div>
         </section>
-
-        <div id="portfolio">
-            <section id="portfolio-cont1" class="pf-item">
-                section 01
-            </section>
-            <section id="portfolio-cont2" class="pf-item">
-                section 02
-            </section>
-            <section id="portfolio-cont3" class="pf-item">
-                section 03
-            </section>
-            <section id="portfolio-cont4" class="pf-item">
-                section 04
-            </section>
-        </div>
     </main>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.1/ScrollToPlugin.min.js"></script>
+    <dialog class="project-window" id="project-01" aria-labelledby="project-01-title">
+        <div class="project-folder-tab" aria-hidden="true"><span>Project 01</span></div>
+        <header class="project-titlebar">
+            <p><svg class="project-folder-icon" viewBox="0 0 28 24" fill="none" aria-hidden="true"><path d="M2 7V4a2 2 0 0 1 2-2h7l3 3h10a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7Z"/><path d="M2 8h24"/></svg><span class="project-index">Projects <span aria-hidden="true">/</span></span><strong>Little Fox</strong></p>
+            <nav class="project-nav" aria-label="상세 내용">
+                    <a href="#p01-overview" aria-current="location"><span aria-hidden="true">01</span> 프로젝트 개요</a>
+                    <a href="#p01-comparison"><span aria-hidden="true">02</span> 비포 · 애프터</a>
+                    <a href="#p01-details"><span aria-hidden="true">03</span> 핵심 작업</a>
+            </nav>
+            <button class="project-close" type="button" aria-label="프로젝트 창 닫기" autofocus><span aria-hidden="true">×</span></button>
+        </header>
+        <div class="project-window-body">
+            <div class="project-scroll" tabindex="0" aria-label="리틀팍스 프로젝트 상세 내용">
+                <article class="project-case">
+                    <section class="case-overview" id="p01-overview" aria-labelledby="project-01-title">
+                        <div class="case-intro">
+                            <div class="case-intro-heading">
+                                <p class="case-eyebrow">PROJECT 01 · LITTLE FOX</p>
+                                <h2 id="project-01-title">리틀팍스 소개 페이지</h2>
+                                <p class="case-lead">다음 섹션이 궁금해지는 스크롤.</p>
+                            </div>
+                            <div class="case-intro-description">
+                                <p class="case-summary">긴 페이지에서도 지루하지 않도록 섹션마다 다른 인터랙션을 넣었습니다. 새로운 효과를 보며 다음 섹션까지 내려가 보고 싶게 만드는 것이 목표였습니다.</p>
+                                <div class="case-actions">
+                                    <a class="case-action-primary" href="https://chaseoeun.github.io/onescroll-interaction/" target="_blank" rel="noopener noreferrer">완성된 사이트 보기 <span aria-hidden="true">↗</span></a>
+                                    <a class="case-action-secondary" href="https://github.com/ChaSeoeun/onescroll-interaction" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </div>
+                        </div>
+                        <figure class="case-cover">
+                            <img src="img/projects/project-01/after-desktop.png" width="1440" height="900" alt="리틀팍스 리뉴얼 첫 화면. 영어동화 세상 리틀팍스 제목 아래 캐릭터들이 책과 태블릿을 보고 있는 모습" decoding="async">
+                            <figcaption>리틀팍스 소개 페이지 · 리뉴얼 화면</figcaption>
+                        </figure>
+                        <dl class="case-meta">
+                            <div><dt>프로젝트</dt><dd>브랜드 소개 페이지 리뉴얼</dd></div>
+                            <div><dt>담당 작업</dt><dd>반응형 퍼블리싱<br>스크롤 인터랙션 구현</dd></div>
+                            <div><dt>지원 기기</dt><dd>PC · 태블릿 · 모바일</dd></div>
+                            <div><dt>사용 기술</dt><dd>HTML · CSS · JavaScript<br>GSAP · ScrollTrigger</dd></div>
+                        </dl>
+                    </section>
 
-    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.35/bundled/lenis.min.js"></script>
+                    <section class="case-section" id="p01-comparison" aria-labelledby="p01-comparison-title">
+                        <header class="case-section-heading"><div><p class="case-eyebrow">01 / BEFORE &amp; AFTER</p><h3 id="p01-comparison-title">같은 정보, 달라진 경험.</h3></div></header>
+                        <p class="case-section-description">소개 내용은 유지하면서 섹션마다 다른 전환과 모션을 더했습니다. 정보를 읽는 동안 다음 장면에 대한 호기심이 이어지도록 구성했습니다.</p>
+                        <div class="case-device-tabs" role="tablist" aria-label="비포·애프터 비교 기기">
+                            <button type="button" role="tab" id="p01-tab-desktop" aria-selected="true" aria-controls="p01-compare-desktop" data-compare-device="desktop">PC 화면</button>
+                            <button type="button" role="tab" id="p01-tab-mobile" aria-selected="false" aria-controls="p01-compare-mobile" data-compare-device="mobile" tabindex="-1">모바일 화면</button>
+                        </div>
+                        <div class="case-comparison" id="p01-compare-desktop" role="tabpanel" aria-labelledby="p01-tab-desktop">
+                            <figure class="case-compare-card"><figcaption><span class="case-before-tag">BEFORE</span><strong>정보를 길게 나열한 소개</strong></figcaption><a class="case-compare-image" href="img/projects/project-01/before-desktop-full.png" target="_blank" rel="noopener noreferrer" aria-label="PC 비포 전체 화면을 새 탭에서 크게 보기"><img src="img/projects/project-01/before-desktop.png" alt="기존 리틀팍스 PC 소개 페이지. 상단 배너 아래에 서비스 설명이 이어지는 화면" width="1440" height="900" loading="lazy"><span>기존 전체 화면 보기 ↗</span></a><p>서비스 설명과 후기, 학습자료가 긴 페이지에 이어지는 구성입니다.</p></figure>
+                            <figure class="case-compare-card"><figcaption><span class="case-after-tag">AFTER</span><strong>장면과 탐색으로 이어지는 소개</strong></figcaption><a class="case-compare-image" href="https://chaseoeun.github.io/onescroll-interaction/" target="_blank" rel="noopener noreferrer" aria-label="리뉴얼 PC 사이트를 새 탭에서 보기"><img src="img/projects/project-01/after-desktop.png" alt="리뉴얼 PC 화면. 캐릭터 중심의 도입부와 우측 섹션 바로가기" width="1440" height="900" loading="lazy"><span>구현 사이트 보기 ↗</span></a><p>도입부의 장면 전환과 섹션 목차로 읽는 흐름과 탐색을 연결했습니다.</p></figure>
+                        </div>
+                        <div class="case-comparison case-comparison-mobile" id="p01-compare-mobile" role="tabpanel" aria-labelledby="p01-tab-mobile" hidden>
+                            <figure class="case-compare-card"><figcaption><span class="case-before-tag">BEFORE</span><strong>긴 세로 스크롤</strong></figcaption><a class="case-compare-image" href="img/projects/project-01/before-mobile-full.png" target="_blank" rel="noopener noreferrer" aria-label="모바일 비포 전체 화면을 새 탭에서 크게 보기"><img src="img/projects/project-01/before-mobile.png" alt="기존 리틀팍스 모바일 소개 페이지" width="390" height="844" loading="lazy"><span>기존 전체 화면 보기 ↗</span></a><p>텍스트와 이미지가 세로로 길게 이어지는 모바일 화면입니다.</p></figure>
+                            <figure class="case-compare-card"><figcaption><span class="case-after-tag">AFTER</span><strong>기기에 맞춘 화면과 조작</strong></figcaption><a class="case-compare-image" href="https://chaseoeun.github.io/onescroll-interaction/" target="_blank" rel="noopener noreferrer" aria-label="리뉴얼 모바일 사이트를 새 탭에서 보기"><img src="img/projects/project-01/after-mobile.png" alt="리뉴얼 모바일 첫 화면. 화면 폭에 맞춘 제목과 캐릭터, 접을 수 있는 목차 버튼" width="390" height="844" loading="lazy"><span>구현 사이트 보기 ↗</span></a><p>화면 크기와 터치 환경에 맞춰 콘텐츠 배치와 탐색 방식을 조정했습니다.</p></figure>
+                        </div>
+                    </section>
 
-    <script>
-        // intro-sec 모션 주기
-        const introAni = gsap.timeline();
-        introAni.from("#intro .t2", { autoAlpha: 0, duration: 1, y: 50 }, "+=1")
-            .from("#intro .t3", { autoAlpha: 0, duration: 1, y: 50 }, "+=1")
-            .from("#intro .t4", { autoAlpha: 0, duration: 1, y: 50 }, "+=1")
-            .from("#intro .t5", { autoAlpha: 0, duration: 1, y: 50 }, "+=1")
-            .from("#intro .t6", { autoAlpha: 0, duration: 1, y: 50 }, "+=1")
+                    <section class="case-section" id="p01-details" aria-labelledby="p01-details-title">
+                        <header class="case-section-heading"><div><p class="case-eyebrow">02 / WHAT I BUILT</p><h3 id="p01-details-title">다음 장면이 궁금해지는 인터랙션.</h3></div></header>
+                        <p class="case-section-description">모션의 목적은 긴 페이지를 탐색하는 과정에 리듬을 만드는 것이었습니다. 홈페이지에 등장하는 흐름에 따라 주요 인터랙션과 구현 방식을 정리했습니다.</p>
+                        <article class="case-showcase" id="p01-device-preview">
+                            <article class="case-feature"><span class="case-feature-number">01</span><div><h4>눌러서 체험하는 기기별 미리보기</h4><p>PC·태블릿·모바일 버튼으로 화면을 전환하고, 지원되는 기기에서 가로·세로 방향을 바꿔 볼 수 있습니다. 정적인 서비스 설명을 직접 조작하는 경험으로 구성했습니다.</p><ul class="case-tags" aria-label="관련 기술"><li>JavaScript</li><li>Responsive UI</li></ul></div></article>
+                            <figure class="case-motion" id="p01-device-demo">
+                                <video controls muted loop playsinline preload="none" poster="img/projects/project-01/motion-devices.png" width="1280" height="800" tabindex="0" aria-label="PC에서 시작해 마우스로 태블릿과 모바일 버튼을 차례로 클릭하고 모바일 화면을 스크롤하는 실제 동작"><source src="img/projects/project-01/motion-devices.mp4" type="video/mp4">이 브라우저에서는 영상을 재생할 수 없습니다. <a href="https://chaseoeun.github.io/onescroll-interaction/#story" target="_blank" rel="noopener noreferrer">기기별 미리보기 직접 보기</a></video>
+                                <figcaption><span>PC → 태블릿 → 모바일 · 클릭에 따라 이어지는 기기 전환</span><a href="https://chaseoeun.github.io/onescroll-interaction/#story" target="_blank" rel="noopener noreferrer">직접 체험하기 ↗</a></figcaption>
+                            </figure>
+                        </article>
+                        <div class="case-feature-list"><article class="case-feature"><span class="case-feature-number">02</span><div><h4>스크롤로 이어지는 도입부</h4><p>첫 화면의 일러스트가 모니터 안으로 들어가며 서비스 소개로 이어집니다. 스크롤 진행에 맞춰 크기와 위치, 텍스트의 등장 시점을 연결했습니다.</p><ul class="case-tags" aria-label="관련 기술"><li>GSAP</li><li>ScrollTrigger</li></ul></div></article></div>
+                        <article class="case-showcase" id="p01-motion-notes">
+                            <div class="case-feature"><span class="case-feature-number">03</span><div><h4>흰 선이 음표가 되고, LP로 이어지기까지</h4><p>검정 배경 위에서 흰 선이 스크롤을 따라 음표와 LP를 그립니다. 선의 끝을 따라가며 다음에는 어떤 그림이 나올지, 어디로 이어질지 궁금하게 만드는 전환을 의도했습니다.</p></div></div>
+                            <figure class="case-motion">
+                                <video controls muted loop playsinline preload="none" poster="img/projects/project-01/motion-notes.png" tabindex="0" aria-label="실제 구현한 음표와 LP 스크롤 드로잉 영상"><source src="img/projects/project-01/motion-notes.mp4" type="video/mp4">이 브라우저에서는 영상을 재생할 수 없습니다. <a href="https://chaseoeun.github.io/onescroll-interaction/#draw-path" target="_blank" rel="noopener noreferrer">드로잉 직접 보기</a></video>
+                                <figcaption><span>음표에서 LP로 이어지는 스크롤 드로잉</span><a href="https://chaseoeun.github.io/onescroll-interaction/#draw-path" target="_blank" rel="noopener noreferrer">드로잉 직접 보기 ↗</a></figcaption>
+                            </figure>
+                            <p class="case-motion-implementation"><strong>구현 포인트</strong> SVG 경로의 드로잉 진행률과 선 끝의 흰 점을 같은 스크롤 값에 연결했습니다. 음표와 LP를 지난 선이 다음 장면까지 이어지도록 구성했습니다.</p>
+                            <ul class="case-tags" aria-label="드로잉 구현 기술"><li>SVG Path</li><li>스크롤 연동 드로잉</li><li>GSAP · ScrollTrigger</li></ul>
+                        </article>
+                        <div class="case-feature-list"><article class="case-feature"><span class="case-feature-number">04</span><div><h4>긴 내용을 탐색하기 쉬운 정보 구조</h4><p>섹션 목차와 아코디언으로 필요한 내용을 찾아볼 수 있게 했습니다. 키보드 조작과 모션 감소 설정을 고려하고, 모바일에서는 화면 크기와 입력 방식에 맞는 동작을 적용했습니다.</p><ul class="case-tags" aria-label="관련 작업"><li>Section Navigation</li><li>Accordion</li><li>Reduced Motion</li></ul></div></article></div>
+                        <article class="case-showcase" id="p01-motion-awards">
+                            <div class="case-feature"><span class="case-feature-number">05</span><div><h4>영화 오프닝처럼, 글자 안에서 돌아가는 콘텐츠</h4><p>수상 이력을 소개하기 전, 영화 타이틀 시퀀스에서 착안한 어워즈 오프닝을 넣었습니다. AWARDS 글자 안에서 콘텐츠 이미지가 릴처럼 넘어가며 이 섹션으로 시선을 모으도록 했습니다.</p></div></div>
+                            <figure class="case-motion">
+                                <video controls muted loop playsinline preload="none" poster="img/projects/project-01/motion-awards.png" tabindex="0" aria-label="실제 구현한 AWARDS 글자 내부 이미지 릴 스크롤 모션 영상"><source src="img/projects/project-01/motion-awards.mp4" type="video/mp4">이 브라우저에서는 영상을 재생할 수 없습니다. <a href="https://chaseoeun.github.io/onescroll-interaction/#section13" target="_blank" rel="noopener noreferrer">어워즈 섹션 보기</a></video>
+                                <figcaption><span>텍스트 마스크 안에서 움직이는 이미지 릴</span><a href="https://chaseoeun.github.io/onescroll-interaction/#section13" target="_blank" rel="noopener noreferrer">어워즈 섹션 보기 ↗</a></figcaption>
+                            </figure>
+                            <p class="case-motion-implementation"><strong>구현 포인트</strong> SVG 텍스트 마스크 안에 이미지 릴을 배치하고, 열마다 속도와 시작 위치에 차이를 주었습니다. 역방향으로 스크롤해도 같은 이미지와 위치로 돌아오도록 연결했습니다.</p>
+                            <ul class="case-tags" aria-label="어워즈 구현 기술"><li>SVG 텍스트 마스킹</li><li>이미지 릴</li><li>스크롤 연동 모션</li></ul>
+                        </article>
+                    </section>
+                    <footer class="case-outro"><div><p class="case-eyebrow">EXPLORE THE PROJECT</p><h3>스크롤하며 직접 경험해 보세요.</h3></div><a class="case-action-primary" href="https://chaseoeun.github.io/onescroll-interaction/" target="_blank" rel="noopener noreferrer">사이트 열기 <span aria-hidden="true">↗</span></a></footer>
+                </article>
+            </div>
+        </div>
+    </dialog>
 
-        ScrollTrigger.create({
-            animation: introAni,
-            trigger: "#intro",
-            start: "top top",
-            end: "+=2500",
-            scrub: true,
-            pin: true,
-            anticipatePin: 1
-        });
-
-        // skill 아이콘 및 버튼 제어
-        const skillAni = gsap.timeline({
-            defaults: { duration: 0.8, ease: "power2.out" }
-        });
-
-        skillAni.to("#my .my-sec-id-skill img", {
-            y: 0,
-            autoAlpha: 1,
-            stagger: 0.2
-        })
-
-            .to("#my .my-sec-id-button", {
-                autoAlpha: 1,
-                y: 0,
-                duration: 1,
-                ease: "power3.out"
-            }, "+=0.1");
-
-        ScrollTrigger.create({
-            animation: skillAni,
-            trigger: "#my",
-            start: "top top",
-            end: "+=2000",
-            scrub: true,
-            pin: true,
-            anticipatePin: 1
-        });
-
-        // skill 아이콘 hover를 GSAP로 제어
-        document.querySelectorAll('#my .my-sec-id-skill img').forEach((el) => {
-            el.addEventListener('mouseenter', () => {
-                gsap.to(el, { scale: .8, duration: 0.2, overwrite: 'auto' });
-            });
-            el.addEventListener('mouseleave', () => {
-                gsap.to(el, { scale: 1, duration: 0.2, overwrite: 'auto' });
-            });
-        });
-
-
-        // 커리어 팝업 노출 js
-        const showBtn = document.querySelector(".my-sec-id-button");
-        const pop = document.querySelector(".my-sec-id-pop");
-        const closeBtn = document.querySelector(".my-sec-id-pop .xi-close-circle");
-
-        showBtn.addEventListener("click", (e) => {
-            e.preventDefault();
-            pop.classList.add("active");
-        });
-
-        closeBtn.addEventListener("click", () => {
-            pop.classList.remove("active");
-        });
-
-        const blackBg = document.querySelector(".my-sec-id-pop .black-bg");
-        blackBg.addEventListener("click", () => {
-            pop.classList.remove("active");
-        });
-
-
-        let panels = gsap.utils.toArray(".pf-item");
-        let tops = panels.map(panel => ScrollTrigger.create({ trigger: panel, start: "top top" }));
-
-        panels.forEach((panel, i) => {
-            ScrollTrigger.create({
-                trigger: panel,
-                start: "top top",
-                pin: true,
-                pinSpacing: false
-            })
-        });
-    </script>
-
-
+    <script src="js/portfolio.js" defer></script>
+    <script src="js/project-window.js" defer></script>
 </body>
-
 </html>
